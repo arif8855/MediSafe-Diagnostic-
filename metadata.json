@@ -1,0 +1,6 @@
+{
+  "name": "Medisafe Diagnostic",
+  "description": "Commercial SaaS-Grade Diagnostic Laboratory and Healthcare Management Platform with AI Assist, Multi-Portal Workspace, Mobile Simulator, and Production-Ready Architectural Documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
